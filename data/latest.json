@@ -1,8 +1,9 @@
 {
-  "fetched_at": "2026-12-31T17:35:24.650083Z",
+  "fetched_at": "2027-01-01T17:48:24.074583Z",
   "stats": {
     "public_repos": 20,
     "commits_90d": 163,
+    "pypi_downloads_month": 20,
     "medium_articles": 1,
     "youtube_videos": 15
   },
